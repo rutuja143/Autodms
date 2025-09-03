@@ -1,0 +1,41 @@
+Welcome to AutoDms. Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our application.
+
+1. Information We Collect
+
+We may collect your name, email address, and Instagram username when you connect your Instagram account.
+
+We do not store your password or sensitive credentials.
+
+Any data accessed from Instagram (such as profile information or media) is used only to provide the requested features.
+
+2. How We Use Your Information
+
+To authenticate your Instagram account and provide app functionality.
+
+To improve the user experience.
+
+We do not share, sell, or rent your information to third parties.
+
+3. Data Storage and Security
+
+We do not permanently store Instagram data on our servers.
+
+All data is processed temporarily and securely for app functionality.
+
+4. Third-Party Services
+
+Our app uses Instagram Graph API provided by Meta.
+
+By using our app, you also agree to Instagram's Privacy Policy
+ and Meta Privacy Policy
+.
+
+5. Data Deletion
+
+You can request data deletion at any time by contacting us at [your email address].
+
+We will delete all related data within 30 days of the request.
+
+6. Contact Us
+
+If you have any questions about this Privacy Policy, contact us at:
